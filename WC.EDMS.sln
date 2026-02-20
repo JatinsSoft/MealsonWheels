@@ -1,0 +1,61 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.2.32630.192
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "WC.API", "src\Q3.API\WC.API.csproj", "{4A0D4835-04C5-46DA-9561-9DF2E50B645E}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "WC.Business", "src\Q3.Business\WC.Business.csproj", "{943CEF3E-CA97-493C-AB53-E1506DE1CE01}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "WC.Data", "src\Q3.Data\WC.Data.csproj", "{7C49EA09-2A64-4C56-9EFA-1658DB918499}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "WC.Shared", "src\Q3.Shared\WC.Shared.csproj", "{FA16F2C5-5DD8-4F3A-B8B3-FC7E29869A96}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "WC.Integration", "src\Q3.Integration\WC.Integration.csproj", "{43D64758-E943-48DB-9E73-B504C7856AB1}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WC.Security.TokenProvider", "src\WC.Security.TokenProvider\WC.Security.TokenProvider.csproj", "{7CC7A894-3AC1-47EF-B9CB-0E6B9A9E39D1}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WC.Scheduler", "src\WC.Scheduler\WC.Scheduler.csproj", "{4F72DE31-5B10-4DB7-A0A2-91D3BC37CC38}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4A0D4835-04C5-46DA-9561-9DF2E50B645E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4A0D4835-04C5-46DA-9561-9DF2E50B645E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4A0D4835-04C5-46DA-9561-9DF2E50B645E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4A0D4835-04C5-46DA-9561-9DF2E50B645E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{943CEF3E-CA97-493C-AB53-E1506DE1CE01}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{943CEF3E-CA97-493C-AB53-E1506DE1CE01}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{943CEF3E-CA97-493C-AB53-E1506DE1CE01}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{943CEF3E-CA97-493C-AB53-E1506DE1CE01}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7C49EA09-2A64-4C56-9EFA-1658DB918499}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7C49EA09-2A64-4C56-9EFA-1658DB918499}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7C49EA09-2A64-4C56-9EFA-1658DB918499}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7C49EA09-2A64-4C56-9EFA-1658DB918499}.Release|Any CPU.Build.0 = Release|Any CPU
+		{FA16F2C5-5DD8-4F3A-B8B3-FC7E29869A96}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FA16F2C5-5DD8-4F3A-B8B3-FC7E29869A96}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FA16F2C5-5DD8-4F3A-B8B3-FC7E29869A96}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FA16F2C5-5DD8-4F3A-B8B3-FC7E29869A96}.Release|Any CPU.Build.0 = Release|Any CPU
+		{43D64758-E943-48DB-9E73-B504C7856AB1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{43D64758-E943-48DB-9E73-B504C7856AB1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{43D64758-E943-48DB-9E73-B504C7856AB1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{43D64758-E943-48DB-9E73-B504C7856AB1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7CC7A894-3AC1-47EF-B9CB-0E6B9A9E39D1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7CC7A894-3AC1-47EF-B9CB-0E6B9A9E39D1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7CC7A894-3AC1-47EF-B9CB-0E6B9A9E39D1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7CC7A894-3AC1-47EF-B9CB-0E6B9A9E39D1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4F72DE31-5B10-4DB7-A0A2-91D3BC37CC38}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4F72DE31-5B10-4DB7-A0A2-91D3BC37CC38}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4F72DE31-5B10-4DB7-A0A2-91D3BC37CC38}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4F72DE31-5B10-4DB7-A0A2-91D3BC37CC38}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {07F678B9-E39D-4506-A4F9-554DCDDC6E78}
+	EndGlobalSection
+EndGlobal

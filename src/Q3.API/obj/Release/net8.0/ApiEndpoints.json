@@ -1,0 +1,793 @@
+[
+  {
+    "ContainingType": "WC.API.Controllers.Command.AdminController",
+    "Method": "UpdateGuidanceContent",
+    "RelativePath": "api/command/Admin/guidancecontent",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "command",
+        "Type": "WC.Business.CommandHandlers.Commands.UpdateGuidanceContentCommand",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "WC.API.Controllers.Command.AdminController",
+    "Method": "ChangeUserStatus",
+    "RelativePath": "api/command/Admin/status",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "WC.Shared.DTO.Admin.ChangeUserStatusRequestDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "WC.API.Controllers.Command.AdminController",
+    "Method": "SaveUserWithRole",
+    "RelativePath": "api/command/Admin/user",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "WC.Shared.DTO.Admin.SaveUserWithRoleRequestDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "WC.API.Controllers.Command.FileController",
+    "Method": "DeleteFile",
+    "RelativePath": "api/command/File/delete",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "DocumentId",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "WC.API.Controllers.Command.FileController",
+    "Method": "UploadFile",
+    "RelativePath": "api/command/File/upload",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "JobId",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "SectionId",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "SubsectionId",
+        "Type": "System.Nullable\u00601[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      },
+      {
+        "Name": "Files",
+        "Type": "System.Collections.Generic.IEnumerable\u00601[[Microsoft.AspNetCore.Http.IFormFile, Microsoft.AspNetCore.Http.Features, Version=8.0.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60]]",
+        "IsRequired": false
+      },
+      {
+        "Name": "Remark",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "WC.API.Controllers.Command.JobController",
+    "Method": "AddComment",
+    "RelativePath": "api/command/Job/comment",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "WC.Shared.DTO.Job.CommentDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "WC.API.Controllers.Command.JobController",
+    "Method": "EditComment",
+    "RelativePath": "api/command/Job/comment",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "WC.Shared.DTO.Job.EditCommentsRequestDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "WC.API.Controllers.Command.JobController",
+    "Method": "DeleteComment",
+    "RelativePath": "api/command/Job/comment/delete",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "WC.Shared.DTO.Job.DeleteCommentRequestDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "WC.API.Controllers.Command.JobController",
+    "Method": "SaveDescription",
+    "RelativePath": "api/command/Job/description",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "WC.Shared.DTO.Job.SaveJobSectionDescriptionDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "WC.API.Controllers.Command.JobController",
+    "Method": "CreateDms",
+    "RelativePath": "api/command/Job/dms",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "WC.Shared.DTO.Job.CreateDmsRequestDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "WC.API.Controllers.Command.JobController",
+    "Method": "AddFinalDeclaration",
+    "RelativePath": "api/command/Job/finaldeclaration",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "WC.Shared.DTO.Job.FinalDeclarationRequestDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "WC.API.Controllers.Command.JobController",
+    "Method": "AddInterimSectionSignOff",
+    "RelativePath": "api/command/Job/interimsectionsignoff",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "WC.Shared.DTO.Job.DeliverableInterimSectionSignOffRequestDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "WC.API.Controllers.Command.JobController",
+    "Method": "SaveReopenReason",
+    "RelativePath": "api/command/Job/reopen",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "WC.Shared.DTO.Job.ReopenRequestCreateDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "WC.API.Controllers.Command.JobController",
+    "Method": "SaveReopenDecision",
+    "RelativePath": "api/command/Job/reopendecision",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "WC.Shared.DTO.Job.ReopenRequestDecisionDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "WC.API.Controllers.Command.JobController",
+    "Method": "SaveReopenDecisionEmail",
+    "RelativePath": "api/command/Job/reopendecisionemail",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "WC.Shared.DTO.Job.ReopenRequestDecisionEmailDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "WC.API.Controllers.Command.JobController",
+    "Method": "AddSignOff",
+    "RelativePath": "api/command/Job/signoff",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "WC.Shared.DTO.Job.SignOffRequestDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "WC.API.Controllers.Command.TeamController",
+    "Method": "EditTeamMember",
+    "RelativePath": "api/command/Team/edit",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "WC.Shared.DTO.Team.EditTeamMemberRequestDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "WC.API.Controllers.Command.TeamController",
+    "Method": "AddTeamMember",
+    "RelativePath": "api/command/Team/member",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "WC.Shared.DTO.Team.AddTeamMemberRequestDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "WC.API.Controllers.Command.TeamController",
+    "Method": "ChangeTeamMemberStatus",
+    "RelativePath": "api/command/Team/status",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "WC.Shared.DTO.Team.ChangeTeamMemberStatusRequestDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "WC.API.Controllers.Query.AdminController",
+    "Method": "GetGuidanceContentGridList",
+    "RelativePath": "api/query/Admin/getguidancecontents",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "query",
+        "Type": "WC.Business.Query.Queries.GuidanceContentGridListQuery",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "WC.Shared.OperationResult.ServiceOperationResult\u00601[[System.Collections.Generic.List\u00601[[WC.Shared.DTO.Admin.GuidanceContentDto, WC.Shared, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "WC.API.Controllers.Query.AdminController",
+    "Method": "GetGuidanceContentById",
+    "RelativePath": "api/query/Admin/guidancecontentbybusinessId",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "businessUnitId",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "WC.API.Controllers.Query.AdminController",
+    "Method": "SearchUsers",
+    "RelativePath": "api/query/Admin/searchusersbynameoremail",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "WC.Data.Query.Dto.Admin.SearchUserRequestDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "WC.API.Controllers.Query.AdminController",
+    "Method": "GetUserById",
+    "RelativePath": "api/query/Admin/user",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "userRoleId",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "WC.API.Controllers.Query.AdminController",
+    "Method": "GetUserRolesList",
+    "RelativePath": "api/query/Admin/userlist",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "WC.Shared.DTO.Admin.AdminUserListRequestDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "WC.API.Controllers.Query.DashboardController",
+    "Method": "GetArchiveDashboard",
+    "RelativePath": "api/query/Dashboard/getarchivedashboard",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "archiveDashboardRequest",
+        "Type": "WC.Shared.DTO.Dashboard.ArchiveDashboardRequestDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "WC.API.Controllers.Query.DashboardController",
+    "Method": "GetEngagementDashboardResults",
+    "RelativePath": "api/query/Dashboard/getengagement",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "engagementDashboardRequest",
+        "Type": "WC.Shared.DTO.Dashboard.EngagementDashboardRequestDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "WC.API.Controllers.Query.DashboardController",
+    "Method": "GetPillarLeaderDashboardResults",
+    "RelativePath": "api/query/Dashboard/getpillarleader",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "pillarLeaderDashboardRequest",
+        "Type": "WC.Shared.DTO.Dashboard.PillarLeaderDashboardRequestDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "WC.API.Controllers.Query.DashboardController",
+    "Method": "GetQrmgDashboardResults",
+    "RelativePath": "api/query/Dashboard/getqrmg",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "qrmgDashboardRequest",
+        "Type": "WC.Shared.DTO.Dashboard.QrmgDashboardRequestDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "WC.API.Controllers.Query.ErpController",
+    "Method": "UploadFile",
+    "RelativePath": "api/query/Erp/job/status",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "JobId",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "WC.API.Controllers.Query.FileController",
+    "Method": "DownloadFile",
+    "RelativePath": "api/query/File/download",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "DocumentId",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "WC.API.Controllers.Query.FileController",
+    "Method": "DownloadAllFiles",
+    "RelativePath": "api/query/File/downloadall",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "JobId",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "SectionId",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "SubsectionId",
+        "Type": "System.Nullable\u00601[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "WC.API.Controllers.Query.JobController",
+    "Method": "GetClients",
+    "RelativePath": "api/query/Job/clients",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "WC.API.Controllers.Query.JobController",
+    "Method": "GetJobComments",
+    "RelativePath": "api/query/Job/comments",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "jobId",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "sectionId",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "WC.API.Controllers.Query.JobController",
+    "Method": "ViewDocumentDetails",
+    "RelativePath": "api/query/Job/documentdetails",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "JobId",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "SectionId",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "SubsectionId",
+        "Type": "System.Nullable\u00601[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "WC.API.Controllers.Query.JobController",
+    "Method": "FinalDeclarationStatusCheck",
+    "RelativePath": "api/query/Job/finaldeclarationstatuscheck",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "requestDto",
+        "Type": "WC.Shared.DTO.Job.FinalDeclarationStatusCheckRequestDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "WC.API.Controllers.Query.JobController",
+    "Method": "GetSignOffDetails",
+    "RelativePath": "api/query/Job/getsignoffdetails",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "WC.Shared.DTO.Job.GetSignOffDetailsRequestDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "WC.API.Controllers.Query.JobController",
+    "Method": "GetJobCodeDetails",
+    "RelativePath": "api/query/Job/jobcodedetails",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "JobId",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "WC.API.Controllers.Query.JobController",
+    "Method": "GetJobCodesByClient",
+    "RelativePath": "api/query/Job/jobcodes",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "clientName",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "WC.API.Controllers.Query.SystemController",
+    "Method": "GetBusinessUnitDropdown",
+    "RelativePath": "api/query/System/businessunits",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "WC.Shared.OperationResult.ServiceOperationResult\u00601[[System.Collections.Generic.List\u00601[[WC.Shared.DTO.Admin.BusinessUnitDto, WC.Shared, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "WC.API.Controllers.Query.SystemController",
+    "Method": "GetSectionDropdown",
+    "RelativePath": "api/query/System/sections",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "WC.Shared.OperationResult.ServiceOperationResult\u00601[[System.Collections.Generic.List\u00601[[WC.Shared.DTO.Admin.SectionDto, WC.Shared, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "WC.API.Controllers.Query.SystemController",
+    "Method": "GetSolutionsDropdown",
+    "RelativePath": "api/query/System/solutions",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "WC.API.Controllers.Query.TeamsController",
+    "Method": "GetActionHistoryByJobId",
+    "RelativePath": "api/query/Teams/getactionhistorybyjobid",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "requestDto",
+        "Type": "WC.Shared.DTO.Job.GetJobMembersRequestDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "WC.API.Controllers.Query.TeamsController",
+    "Method": "GetJobMemberDetails",
+    "RelativePath": "api/query/Teams/getjobMember",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "WC.Shared.DTO.Team.GetJobMemberDetailsRequestDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "WC.API.Controllers.Query.TeamsController",
+    "Method": "GetJobMembers",
+    "RelativePath": "api/query/Teams/getmembers",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "requestDto",
+        "Type": "WC.Shared.DTO.Job.JobRequestTeams",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "WC.API.Controllers.SessionController",
+    "Method": "RemoveIdpTokenAndSession",
+    "RelativePath": "api/Session/logout",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "WC.API.Controllers.SessionController",
+    "Method": "GetUserDetailsFromIdpTokenAndSetSession",
+    "RelativePath": "api/Session/usersession",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Program\u002B\u003C\u003Ec",
+    "Method": "\u003C\u003CMain\u003E$\u003Eb__0_5",
+    "RelativePath": "healthcheck",
+    "HttpMethod": "GET",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ]
+  }
+]

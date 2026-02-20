@@ -1,0 +1,13 @@
+D:\Projects\EDMS-latest\edms_walker_backend\src\Q3.Shared\bin\Release\net8.0\linux-x64\WC.Shared.deps.json
+D:\Projects\EDMS-latest\edms_walker_backend\src\Q3.Shared\bin\Release\net8.0\linux-x64\WC.Shared.dll
+D:\Projects\EDMS-latest\edms_walker_backend\src\Q3.Shared\bin\Release\net8.0\linux-x64\WC.Shared.pdb
+D:\Projects\EDMS-latest\edms_walker_backend\src\Q3.Shared\obj\Release\net8.0\linux-x64\WC.Shared.csproj.AssemblyReference.cache
+D:\Projects\EDMS-latest\edms_walker_backend\src\Q3.Shared\obj\Release\net8.0\linux-x64\WC.Shared.GeneratedMSBuildEditorConfig.editorconfig
+D:\Projects\EDMS-latest\edms_walker_backend\src\Q3.Shared\obj\Release\net8.0\linux-x64\WC.Shared.AssemblyInfoInputs.cache
+D:\Projects\EDMS-latest\edms_walker_backend\src\Q3.Shared\obj\Release\net8.0\linux-x64\WC.Shared.AssemblyInfo.cs
+D:\Projects\EDMS-latest\edms_walker_backend\src\Q3.Shared\obj\Release\net8.0\linux-x64\WC.Shared.csproj.CoreCompileInputs.cache
+D:\Projects\EDMS-latest\edms_walker_backend\src\Q3.Shared\obj\Release\net8.0\linux-x64\WC.Shared.sourcelink.json
+D:\Projects\EDMS-latest\edms_walker_backend\src\Q3.Shared\obj\Release\net8.0\linux-x64\WC.Shared.dll
+D:\Projects\EDMS-latest\edms_walker_backend\src\Q3.Shared\obj\Release\net8.0\linux-x64\refint\WC.Shared.dll
+D:\Projects\EDMS-latest\edms_walker_backend\src\Q3.Shared\obj\Release\net8.0\linux-x64\WC.Shared.pdb
+D:\Projects\EDMS-latest\edms_walker_backend\src\Q3.Shared\obj\Release\net8.0\linux-x64\ref\WC.Shared.dll

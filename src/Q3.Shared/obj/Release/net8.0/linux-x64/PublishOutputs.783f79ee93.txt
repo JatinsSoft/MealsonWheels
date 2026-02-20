@@ -1,0 +1,7 @@
+D:\Projects\EDMS-latest\edms_walker_backend\publish\WC.Shared.dll
+D:\Projects\EDMS-latest\edms_walker_backend\publish\WC.Shared.deps.json
+D:\Projects\EDMS-latest\edms_walker_backend\publish\WC.Shared.pdb
+D:\Projects\EDMS-latest\edms_walker_backend\publish\FluentValidation.dll
+D:\Projects\EDMS-latest\edms_walker_backend\publish\FluentValidation.AspNetCore.dll
+D:\Projects\EDMS-latest\edms_walker_backend\publish\FluentValidation.DependencyInjectionExtensions.dll
+D:\Projects\EDMS-latest\edms_walker_backend\publish\Newtonsoft.Json.dll

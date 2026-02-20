@@ -1,0 +1,6 @@
+wwwroot\Assets\EmailTemplates\DmsCreatedNotification.html
+wwwroot\Assets\EmailTemplates\JobSyncFailedNotification.html
+wwwroot\Assets\EmailTemplates\JobSyncSuccessNotification.html
+wwwroot\Assets\EmailTemplates\ReopenRequestApproved.html
+wwwroot\Assets\EmailTemplates\ReopenRequestRaised.html
+wwwroot\Assets\EmailTemplates\ReopenRequestRejected.html

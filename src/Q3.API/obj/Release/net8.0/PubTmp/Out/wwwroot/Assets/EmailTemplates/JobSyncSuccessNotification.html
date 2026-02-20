@@ -1,0 +1,55 @@
+﻿<!DOCTYPE html>
+<html>
+<body>
+    <p style="margin:5px 0 15px 0;">Dear User,</p>
+
+    <p style="margin:5px 0 15px 0;">
+        Please find below the consolidated status of today’s ERP to DMS synchronization activities:
+    </p>
+    <ol>
+        <li>
+            <p style="margin:5px 0 15px 0;">
+                <b> List of successful DMS records </b>
+            </p>
+
+            <table width="600"  cellpadding="0" cellspacing="0" border="1" style="border-collapse:collapse;margin-top:8px;font-family:Arial, sans-serif; font-size:12px;">
+                <thead>
+                    <tr style="background-color:#f2f2f2;">
+                        <th style="padding:4px 8px; text-align:left; line-height:16px;">Job ID</th>
+                        <th style="padding:4px 8px; text-align:left; line-height:16px;">DMS Number</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @@SuccessRows
+                </tbody>
+            </table>
+
+        </li>
+        <li>
+            <p style="margin:5px 0 15px 0;">
+                <b>List of DMS records where actions were performed</b>
+            </p>
+            <table width="600"  cellpadding="0" cellspacing="0" border="1" style="border-collapse:collapse;margin-top:8px;font-family:Arial, sans-serif; font-size:12px;">
+                <thead>
+                    <tr style="background-color:#f2f2f2;">
+                        <th style="padding:4px 8px; text-align:left; line-height:16px;">DMS Number</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @@ActionDms
+                </tbody>
+            </table>
+        </li>
+    </ol>
+
+    <p style="font-size:14px; color:#777777; margin-top:15px;">
+        Note: This is a system-generated email. Please do not reply.
+    </p>
+
+    <p style="margin:15px 0;">
+        Regards,<br>
+        <strong>System Notification</strong>
+    </p>
+    
+</body>
+</html>

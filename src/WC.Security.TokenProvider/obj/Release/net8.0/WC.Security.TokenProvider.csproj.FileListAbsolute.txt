@@ -1,0 +1,16 @@
+D:\Projects\EDMS-latest\edms_walker_backend\src\WC.Security.TokenProvider\bin\Release\net8.0\WC.Security.TokenProvider.deps.json
+D:\Projects\EDMS-latest\edms_walker_backend\src\WC.Security.TokenProvider\bin\Release\net8.0\WC.Security.TokenProvider.dll
+D:\Projects\EDMS-latest\edms_walker_backend\src\WC.Security.TokenProvider\bin\Release\net8.0\WC.Security.TokenProvider.pdb
+D:\Projects\EDMS-latest\edms_walker_backend\src\WC.Security.TokenProvider\bin\Release\net8.0\WC.Shared.dll
+D:\Projects\EDMS-latest\edms_walker_backend\src\WC.Security.TokenProvider\bin\Release\net8.0\WC.Shared.pdb
+D:\Projects\EDMS-latest\edms_walker_backend\src\WC.Security.TokenProvider\obj\Release\net8.0\WC.Security.TokenProvider.csproj.AssemblyReference.cache
+D:\Projects\EDMS-latest\edms_walker_backend\src\WC.Security.TokenProvider\obj\Release\net8.0\WC.Security.TokenProvider.GeneratedMSBuildEditorConfig.editorconfig
+D:\Projects\EDMS-latest\edms_walker_backend\src\WC.Security.TokenProvider\obj\Release\net8.0\WC.Security.TokenProvider.AssemblyInfoInputs.cache
+D:\Projects\EDMS-latest\edms_walker_backend\src\WC.Security.TokenProvider\obj\Release\net8.0\WC.Security.TokenProvider.AssemblyInfo.cs
+D:\Projects\EDMS-latest\edms_walker_backend\src\WC.Security.TokenProvider\obj\Release\net8.0\WC.Security.TokenProvider.csproj.CoreCompileInputs.cache
+D:\Projects\EDMS-latest\edms_walker_backend\src\WC.Security.TokenProvider\obj\Release\net8.0\WC.Security.TokenProvider.sourcelink.json
+D:\Projects\EDMS-latest\edms_walker_backend\src\WC.Security.TokenProvider\obj\Release\net8.0\WC.Secur.25399698.Up2Date
+D:\Projects\EDMS-latest\edms_walker_backend\src\WC.Security.TokenProvider\obj\Release\net8.0\WC.Security.TokenProvider.dll
+D:\Projects\EDMS-latest\edms_walker_backend\src\WC.Security.TokenProvider\obj\Release\net8.0\refint\WC.Security.TokenProvider.dll
+D:\Projects\EDMS-latest\edms_walker_backend\src\WC.Security.TokenProvider\obj\Release\net8.0\WC.Security.TokenProvider.pdb
+D:\Projects\EDMS-latest\edms_walker_backend\src\WC.Security.TokenProvider\obj\Release\net8.0\ref\WC.Security.TokenProvider.dll

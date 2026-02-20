@@ -1,0 +1,15 @@
+D:\Projects\EDMS-latest\edms_walker_backend\src\Q3.Data\bin\Release\net8.0\linux-x64\WC.Data.deps.json
+D:\Projects\EDMS-latest\edms_walker_backend\src\Q3.Data\bin\Release\net8.0\linux-x64\WC.Data.runtimeconfig.json
+D:\Projects\EDMS-latest\edms_walker_backend\src\Q3.Data\bin\Release\net8.0\linux-x64\WC.Data.dll
+D:\Projects\EDMS-latest\edms_walker_backend\src\Q3.Data\bin\Release\net8.0\linux-x64\WC.Data.pdb
+D:\Projects\EDMS-latest\edms_walker_backend\src\Q3.Data\obj\Release\net8.0\linux-x64\WC.Data.csproj.AssemblyReference.cache
+D:\Projects\EDMS-latest\edms_walker_backend\src\Q3.Data\obj\Release\net8.0\linux-x64\WC.Data.GeneratedMSBuildEditorConfig.editorconfig
+D:\Projects\EDMS-latest\edms_walker_backend\src\Q3.Data\obj\Release\net8.0\linux-x64\WC.Data.AssemblyInfoInputs.cache
+D:\Projects\EDMS-latest\edms_walker_backend\src\Q3.Data\obj\Release\net8.0\linux-x64\WC.Data.AssemblyInfo.cs
+D:\Projects\EDMS-latest\edms_walker_backend\src\Q3.Data\obj\Release\net8.0\linux-x64\WC.Data.csproj.CoreCompileInputs.cache
+D:\Projects\EDMS-latest\edms_walker_backend\src\Q3.Data\obj\Release\net8.0\linux-x64\WC.Data.sourcelink.json
+D:\Projects\EDMS-latest\edms_walker_backend\src\Q3.Data\obj\Release\net8.0\linux-x64\WC.Data.dll
+D:\Projects\EDMS-latest\edms_walker_backend\src\Q3.Data\obj\Release\net8.0\linux-x64\refint\WC.Data.dll
+D:\Projects\EDMS-latest\edms_walker_backend\src\Q3.Data\obj\Release\net8.0\linux-x64\WC.Data.pdb
+D:\Projects\EDMS-latest\edms_walker_backend\src\Q3.Data\obj\Release\net8.0\linux-x64\WC.Data.genruntimeconfig.cache
+D:\Projects\EDMS-latest\edms_walker_backend\src\Q3.Data\obj\Release\net8.0\linux-x64\ref\WC.Data.dll

@@ -1,0 +1,7 @@
+d:\publish\WC.Shared.dll
+d:\publish\WC.Shared.deps.json
+d:\publish\WC.Shared.pdb
+d:\publish\FluentValidation.dll
+d:\publish\FluentValidation.AspNetCore.dll
+d:\publish\FluentValidation.DependencyInjectionExtensions.dll
+d:\publish\Newtonsoft.Json.dll

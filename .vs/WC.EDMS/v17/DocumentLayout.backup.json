@@ -1,0 +1,180 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Projects\\EDMS-latest\\edms_walker_backend\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4F72DE31-5B10-4DB7-A0A2-91D3BC37CC38}|src\\WC.Scheduler\\WC.Scheduler.csproj|d:\\projects\\edms-latest\\edms_walker_backend\\src\\wc.scheduler\\erp\\handlers\\jobsyncfailurehandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F72DE31-5B10-4DB7-A0A2-91D3BC37CC38}|src\\WC.Scheduler\\WC.Scheduler.csproj|solutionrelative:src\\wc.scheduler\\erp\\handlers\\jobsyncfailurehandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A0D4835-04C5-46DA-9561-9DF2E50B645E}|src\\Q3.API\\WC.API.csproj|d:\\projects\\edms-latest\\edms_walker_backend\\src\\q3.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{4A0D4835-04C5-46DA-9561-9DF2E50B645E}|src\\Q3.API\\WC.API.csproj|solutionrelative:src\\q3.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F72DE31-5B10-4DB7-A0A2-91D3BC37CC38}|src\\WC.Scheduler\\WC.Scheduler.csproj|d:\\projects\\edms-latest\\edms_walker_backend\\src\\wc.scheduler\\erp\\handlers\\syncjobcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F72DE31-5B10-4DB7-A0A2-91D3BC37CC38}|src\\WC.Scheduler\\WC.Scheduler.csproj|solutionrelative:src\\wc.scheduler\\erp\\handlers\\syncjobcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C49EA09-2A64-4C56-9EFA-1658DB918499}|src\\Q3.Data\\WC.Data.csproj|d:\\projects\\edms-latest\\edms_walker_backend\\src\\q3.data\\command\\repository\\erp\\jobsyncrespository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C49EA09-2A64-4C56-9EFA-1658DB918499}|src\\Q3.Data\\WC.Data.csproj|solutionrelative:src\\q3.data\\command\\repository\\erp\\jobsyncrespository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43D64758-E943-48DB-9E73-B504C7856AB1}|src\\Q3.Integration\\WC.Integration.csproj|d:\\projects\\edms-latest\\edms_walker_backend\\src\\q3.integration\\erp\\interfaces\\ierpjobsyncapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43D64758-E943-48DB-9E73-B504C7856AB1}|src\\Q3.Integration\\WC.Integration.csproj|solutionrelative:src\\q3.integration\\erp\\interfaces\\ierpjobsyncapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F72DE31-5B10-4DB7-A0A2-91D3BC37CC38}|src\\WC.Scheduler\\WC.Scheduler.csproj|d:\\projects\\edms-latest\\edms_walker_backend\\src\\wc.scheduler\\orchestrator\\sharepointjobservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F72DE31-5B10-4DB7-A0A2-91D3BC37CC38}|src\\WC.Scheduler\\WC.Scheduler.csproj|solutionrelative:src\\wc.scheduler\\orchestrator\\sharepointjobservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F72DE31-5B10-4DB7-A0A2-91D3BC37CC38}|src\\WC.Scheduler\\WC.Scheduler.csproj|d:\\projects\\edms-latest\\edms_walker_backend\\src\\wc.scheduler\\erp\\syncjobcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F72DE31-5B10-4DB7-A0A2-91D3BC37CC38}|src\\WC.Scheduler\\WC.Scheduler.csproj|solutionrelative:src\\wc.scheduler\\erp\\syncjobcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA16F2C5-5DD8-4F3A-B8B3-FC7E29869A96}|src\\Q3.Shared\\WC.Shared.csproj|d:\\projects\\edms-latest\\edms_walker_backend\\src\\q3.shared\\config\\configurationoptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA16F2C5-5DD8-4F3A-B8B3-FC7E29869A96}|src\\Q3.Shared\\WC.Shared.csproj|solutionrelative:src\\q3.shared\\config\\configurationoptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:133:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:134:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:254354193:0:{71f361cc-493f-47c0-923f-f2570b6f8618}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:421934398:0:{81164725-9a96-4ece-a4cb-440d8fd285e5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1613416671:0:{71f361cc-493f-47c0-923f-f2570b6f8618}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "JobSyncFailureHandler.cs",
+              "DocumentMoniker": "D:\\Projects\\EDMS-latest\\edms_walker_backend\\src\\WC.Scheduler\\ERP\\Handlers\\JobSyncFailureHandler.cs",
+              "RelativeDocumentMoniker": "src\\WC.Scheduler\\ERP\\Handlers\\JobSyncFailureHandler.cs",
+              "ToolTip": "D:\\Projects\\EDMS-latest\\edms_walker_backend\\src\\WC.Scheduler\\ERP\\Handlers\\JobSyncFailureHandler.cs",
+              "RelativeToolTip": "src\\WC.Scheduler\\ERP\\Handlers\\JobSyncFailureHandler.cs",
+              "ViewState": "AgIAAK8AAAAAAAAAAAAqwMAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T09:21:55.267Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IErpJobSyncApi.cs",
+              "DocumentMoniker": "D:\\Projects\\EDMS-latest\\edms_walker_backend\\src\\Q3.Integration\\ERP\\Interfaces\\IErpJobSyncApi.cs",
+              "RelativeDocumentMoniker": "src\\Q3.Integration\\ERP\\Interfaces\\IErpJobSyncApi.cs",
+              "ToolTip": "D:\\Projects\\EDMS-latest\\edms_walker_backend\\src\\Q3.Integration\\ERP\\Interfaces\\IErpJobSyncApi.cs",
+              "RelativeToolTip": "src\\Q3.Integration\\ERP\\Interfaces\\IErpJobSyncApi.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T07:06:43.413Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "SyncJobCommand.cs",
+              "DocumentMoniker": "D:\\Projects\\EDMS-latest\\edms_walker_backend\\src\\WC.Scheduler\\ERP\\SyncJobCommand.cs",
+              "RelativeDocumentMoniker": "src\\WC.Scheduler\\ERP\\SyncJobCommand.cs",
+              "ToolTip": "D:\\Projects\\EDMS-latest\\edms_walker_backend\\src\\WC.Scheduler\\ERP\\SyncJobCommand.cs",
+              "RelativeToolTip": "src\\WC.Scheduler\\ERP\\SyncJobCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T07:03:31.045Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "SyncJobCommandHandler.cs",
+              "DocumentMoniker": "D:\\Projects\\EDMS-latest\\edms_walker_backend\\src\\WC.Scheduler\\ERP\\Handlers\\SyncJobCommandHandler.cs",
+              "RelativeDocumentMoniker": "src\\WC.Scheduler\\ERP\\Handlers\\SyncJobCommandHandler.cs",
+              "ToolTip": "D:\\Projects\\EDMS-latest\\edms_walker_backend\\src\\WC.Scheduler\\ERP\\Handlers\\SyncJobCommandHandler.cs",
+              "RelativeToolTip": "src\\WC.Scheduler\\ERP\\Handlers\\SyncJobCommandHandler.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAiwDkAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T05:20:28.226Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "JobSyncRespository.cs",
+              "DocumentMoniker": "D:\\Projects\\EDMS-latest\\edms_walker_backend\\src\\Q3.Data\\Command\\Repository\\ERP\\JobSyncRespository.cs",
+              "RelativeDocumentMoniker": "src\\Q3.Data\\Command\\Repository\\ERP\\JobSyncRespository.cs",
+              "ToolTip": "D:\\Projects\\EDMS-latest\\edms_walker_backend\\src\\Q3.Data\\Command\\Repository\\ERP\\JobSyncRespository.cs",
+              "RelativeToolTip": "src\\Q3.Data\\Command\\Repository\\ERP\\JobSyncRespository.cs",
+              "ViewState": "AgIAADsAAAAAAAAAAAAywE8AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T05:20:28.273Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "SharePointJobService.cs",
+              "DocumentMoniker": "D:\\Projects\\EDMS-latest\\edms_walker_backend\\src\\WC.Scheduler\\Orchestrator\\SharePointJobService.cs",
+              "RelativeDocumentMoniker": "src\\WC.Scheduler\\Orchestrator\\SharePointJobService.cs",
+              "ToolTip": "D:\\Projects\\EDMS-latest\\edms_walker_backend\\src\\WC.Scheduler\\Orchestrator\\SharePointJobService.cs",
+              "RelativeToolTip": "src\\WC.Scheduler\\Orchestrator\\SharePointJobService.cs",
+              "ViewState": "AgIAAGwAAAAAAAAAAAAUwHcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T05:20:28.372Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ConfigurationOptions.cs",
+              "DocumentMoniker": "D:\\Projects\\EDMS-latest\\edms_walker_backend\\src\\Q3.Shared\\Config\\ConfigurationOptions.cs",
+              "RelativeDocumentMoniker": "src\\Q3.Shared\\Config\\ConfigurationOptions.cs",
+              "ToolTip": "D:\\Projects\\EDMS-latest\\edms_walker_backend\\src\\Q3.Shared\\Config\\ConfigurationOptions.cs",
+              "RelativeToolTip": "src\\Q3.Shared\\Config\\ConfigurationOptions.cs",
+              "ViewState": "AgIAAFcAAAAAAAAAAAAhwGcAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T06:24:02.508Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Projects\\EDMS-latest\\edms_walker_backend\\src\\Q3.API\\appsettings.json",
+              "RelativeDocumentMoniker": "src\\Q3.API\\appsettings.json",
+              "ToolTip": "D:\\Projects\\EDMS-latest\\edms_walker_backend\\src\\Q3.API\\appsettings.json",
+              "RelativeToolTip": "src\\Q3.API\\appsettings.json",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAAAEIAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-16T04:39:56.13Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
